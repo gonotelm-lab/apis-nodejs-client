@@ -1,7 +1,7 @@
 repo=gonotelm-lab/apis
 sha=66188aad455290035b017197aacf552a54701078
 short_sha=66188aa
-ref=main
+ref=v0.0.3
 commit_url=https://github.com/gonotelm-lab/apis/commit/66188aa
 pr=7
 pr_url=https://github.com/gonotelm-lab/apis/pull/7
