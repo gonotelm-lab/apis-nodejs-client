@@ -16,4 +16,6 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
 Object.defineProperty(exports, "__esModule", { value: true });
 __exportStar(require("./apps/notelm/dev/identity/v1/identity_service.js"), exports);
 __exportStar(require("./apps/notelm/dev/identity/v1/user.js"), exports);
+__exportStar(require("./apps/notelm/dev/studiotask/v1/studio_task.js"), exports);
+__exportStar(require("./apps/notelm/dev/studiotask/v1/studio_task_service.js"), exports);
 //# sourceMappingURL=index.js.map
